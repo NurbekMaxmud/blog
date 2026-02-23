@@ -46,7 +46,7 @@ Loyiha quyidagi texnologiyalar asosida qurilgan:
 ## 📂 Loyiha Strukturasi
 
 ```text
-Blog/
+blog/
 ├── admin/                 # Admin panel fayllari
 │   ├── dashboard.php      # Postlar ro'yxati va boshqaruv
 │   ├── create_post.php    # Yangi post yaratish
@@ -80,7 +80,7 @@ Loyihani lokal kompyuteringizda ishga tushirish uchun quyidagi qadamlarni bajari
 ### 2. Loyihani yuklab olish
 Terminal yoki Git Bash orqali loyihani klon qiling (yoki ZIP qilib yuklab oling):
 ```bash
-git clone https://github.com/sizning-username/php-blog-loyiha.git
+git clone https://github.com/NurbekMaxmud/blog.git
 ```
 
 ### 3. Ma'lumotlar bazasini sozlash
@@ -94,28 +94,32 @@ Agar sizda MySQL paroli mavjud bo‘lsa, `config/db.php` faylini tahrirlang:
 ```php
 $host = 'localhost';
 $db_name = 'blog_db';
-$username = 'root'; // O‘zgartiring
-$password = '';     // O‘zgartiring
+$username = 'root';     // O‘zgartiring
+$password = 'root';     // O‘zgartiring
 ```
 
 ### 5. Ishga tushirish
+- **XAMPP**, **OpenServer** yoki **MAMP** orqali Apache va MySQL ishlab turgan bo'lishi shart.
+
+Loyihani asosiy papkasida terminalni oching va quydagilarni yozing
+```shell
+php -S localhost:2093
+
+```
+
 Brauzeringizni oching va manzilni kiriting:
-`http://localhost/my_blog`
-
----
-
-## 📸 Skrinshotlar
-
-*(Ixtiyoriy: Bu yerga loyihangiz ishlash jarayonidan rasmlar qo‘shishingiz mumkin)*
+`http://localhost:2093`
 
 ---
 
 ## 👨‍💻 Muallif
 
-**[Sizning Ismingiz]**
-- GitHub: [@sizning-username](https://github.com/sizning-username)
-- LinkedIn: [Sizning Profilingiz](https://linkedin.com/in/sizning-profilingiz)
+**[ Nurbek Maxmud ]**
+
+- GitHub: [@NurbekMaxmud](https://github.com/NurbekMaxmud)
+- LinkedIn: [Nurbek Maxmud](https://www.linkedin.com/in/m-nurbek-uz)
+- Telegram: [@NurbekMaxmud](https://t.me/NurbekMaxmud)
 
 ---
 
-**Izoh:** Bu loyiha ta'lim maqsadida va portfolio uchun yaratilgan.
+**Izoh:** Bu loyiha dasturlash darslarida tushuntirish maqsadida va portfolio uchun yaratilgan.
